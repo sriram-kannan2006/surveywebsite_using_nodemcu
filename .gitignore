@@ -1,0 +1,36 @@
+# Arduino build files
+*.hex
+*.bin
+*.elf
+
+# Arduino temporary files
+*.ino.cpp
+*.ino.cpp.d
+*.o
+*.a
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build folders
+build/
+dist/
+
+# Backup files
+*.bak
+*.tmp
+
+# PlatformIO
+.pio/
+.pioenvs/
+
+# Node modules (if extended)
+node_modules/
